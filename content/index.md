@@ -1,5 +1,5 @@
 ---
-Data da atualização: 2026-12-08
+Data da atualização: 2026-12-09
 title: Teses Tributárias
 tags:
   - indice
@@ -120,12 +120,12 @@ Notas com probabilidade reclassificada (o valor original está na propriedade *P
 - [[1.9 - Exclusão da remuneração do menor aprendiz da base das contribuições]] — reclassificada: Possível → Remoto
 - [[2.10 - Manutenção de créditos de PIS e COFINS sobre combustíveis (LC 192-2022)]] — reclassificada: Possível → Remoto
 - [[3.6 - Exclusão do PIS e da COFINS da base do ICMS]] — reclassificada: Não informada → Remoto
-- [[3.7 - Exclusão do IBS e da CBS da base do ICMS]] — atualização de jurisprudência (dez/2026): sentença de Santos suspensa pelo TJSP; Tema 1223 transitado; quadro de posições dos fiscos estaduais
+- [[3.7 - Exclusão do IBS e da CBS da base do ICMS]] — atualização de jurisprudência (dez/2026): sentença de Santos suspensa pelo TJSP; Tema 1223 transitado; quadro de posições dos fiscos estaduais; fundamentos do Parecer PGFN 3.207/2026 (IBS e CBS fora da base do IPI)
 - [[4.1 - Dedução das subempreitadas da base do ISS]] — reclassificada: Não informada → Possível
 - [[5.3 - Exclusão dos incentivos de ICMS da base do IRPJ e da CSLL sem reserva de incentivos]] — atualização de jurisprudência
 - [[6.2 - Exclusão de cargas roubadas da base do IPI]] — atualização de jurisprudência
 - [[6.4 - Exclusão do crédito presumido de IPI e do REINTEGRA da base do IRPJ e da CSLL]] — reclassificada: Provável → Variável
-- [[6.8 - Exclusão do ICMS da base do IPI]] — atualização de jurisprudência
+- [[6.8 - Exclusão do ICMS da base do IPI]] — atualização de jurisprudência (dez/2026): Tema 1304 transitado em julgado; parecer da PGFN sobre IBS e CBS na base do IPI
 - [[6.10 - Manutenção de créditos de IPI em saídas não tributadas e imunes]] — atualização de jurisprudência
 - [[6.11 - Variação cambial positiva no crédito presumido de IPI]] — reclassificada: Não informada → Provável
 - [[7.3 - Exclusão do IRRF da base da CIDE-Remessa]] — atualização de jurisprudência
